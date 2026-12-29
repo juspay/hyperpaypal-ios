@@ -15,8 +15,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "HyperPayPal",
-            url: "https://public.releases.juspay.in/release/ios/hyper-sdk/2.2.10.3/HyperPayPal.zip",
-            checksum: "3b25b1facf4d8776493bb2ea17c893de9ffbca264e99638b5c37db6181342a76"
+            url: "https://public.releases.juspay.in/release/ios/hyper-sdk/2.2.10.4/HyperPayPal.zip",
+            checksum: "af4b4ce87640ed45d99d3841385402dcdb95145e7765a7fc69de845c0b1b30a0"
         ),
         .binaryTarget(
             name: "PPRiskMagnes",
